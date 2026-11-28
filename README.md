@@ -21,7 +21,7 @@
 Experience the app in action: seamless authentication, dynamic message grouping, user profile pictures, and real-time synchronization.
 
 <div align="center">
-  <video src="assets/videos/demo.mp4" width="320" height="640" controls="controls" muted="muted">
+  <video src="assets/videos/chat%20app.mp4" width="320" height="640" controls="controls" muted="muted">
     Your browser does not support the video tag.
   </video>
 
